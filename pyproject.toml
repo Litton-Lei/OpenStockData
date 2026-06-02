@@ -3,7 +3,7 @@ requires = ["hatchling>=1.25"]
 build-backend = "hatchling.build"
 
 [project]
-name = "cn-a-stock-data"
+name = "openstockdata"
 version = "0.1.0"
 description = "A Python library for fetching A-share market data from public web data sources."
 readme = "README.md"

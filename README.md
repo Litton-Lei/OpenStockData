@@ -3,7 +3,7 @@
 [![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-Apache--2.0-blue?style=flat-square)](LICENSE)
 [![Tests](https://img.shields.io/github/actions/workflow/status/Litton-Lei/OpenStockData/tests.yml?branch=main&style=flat-square&label=tests)](https://github.com/Litton-Lei/OpenStockData/actions)
-[![Package](https://img.shields.io/badge/package-cn--a--stock--data-00A67E?style=flat-square)](https://pypi.org/project/cn-a-stock-data/)
+[![Package](https://img.shields.io/badge/package-openstockdata-00A67E?style=flat-square)](https://github.com/Litton-Lei/OpenStockData)
 
 OpenStockData 是一个面向 A 股研究和量化原型开发的 Python 数据库。它把腾讯行情、东方财富、百度股市通、同花顺、财联社、新浪、巨潮资讯和可选 mootdx 的公开数据源封装成一组清晰、可安装、可测试的 Python API。
 
@@ -23,7 +23,7 @@ OpenStockData 是一个面向 A 股研究和量化原型开发的 Python 数据�
 ## Install
 
 ```bash
-pip install cn-a-stock-data
+pip install git+https://github.com/Litton-Lei/OpenStockData.git
 ```
 
 本地开发或从 GitHub 安装：
@@ -37,7 +37,7 @@ pip install -e ".[dev]"
 可选通达信能力：
 
 ```bash
-pip install "cn-a-stock-data[mootdx]"
+pip install "openstockdata[mootdx] @ git+https://github.com/Litton-Lei/OpenStockData.git"
 ```
 
 ## Quick Start
